@@ -70,8 +70,8 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/你的用户名/DuShe-Accounting.git
-cd DuShe-Accounting
+git clone https://github.com/calorsol/Dushe.git
+cd Dushe
 
 # 安装依赖
 flutter pub get
