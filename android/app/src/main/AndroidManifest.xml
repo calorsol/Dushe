@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="cybermom"
+        android:label="毒舌记账"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

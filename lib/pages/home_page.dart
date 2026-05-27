@@ -55,7 +55,7 @@ class _HomePageState extends ConsumerState<HomePage> {
                   ),
                   child: const Center(
                     child: Text(
-                      '赛',
+                      '毒',
                       style: TextStyle(
                         fontSize: 21,
                         fontWeight: FontWeight.w700,
@@ -69,12 +69,12 @@ class _HomePageState extends ConsumerState<HomePage> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'FINANCIAL VERDICT CENTER',
+                      'TOXIC BOOKKEEPING',
                       style: Theme.of(context).textTheme.labelSmall,
                     ),
                     const SizedBox(height: 2),
                     const Text(
-                      '赛博老妈',
+                      '毒舌记账',
                       style: TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w700,
